@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gw-lens-classifier"
+version = "0.1.0"
+description = "1D PI-ResNet and SEMD baseline code for strongly lensed gravitational-wave pair prescreening."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Qikai Zhang"}
+]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

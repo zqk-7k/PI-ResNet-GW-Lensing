@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Large datasets and outputs
+data/
+runs/
+logs/
+checkpoints/
+outputs/
+output_*/
+dataset_images_*/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.csv.tmp
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

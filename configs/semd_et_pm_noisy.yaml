@@ -1,0 +1,35 @@
+seed: 42
+experiment_name: "semd_et_pm_noisy"
+
+mode:
+  detector: "ET"
+  lens_model: "PM"
+  data_mode: "noisy"
+  transform_method: "cqt"
+
+arrays:
+  lensed_1: "data/ET/PM_data/PM_data_strain_1.npy"
+  lensed_2: "data/ET/PM_data/PM_data_strain_2.npy"
+  unlensed: "data/ET/Unlensed_data/unlensed_data_strain.npy"
+
+images:
+  root: "data/ET/dataset_images_PM_noisy_cqt"
+  sample_rate: 4096
+  max_pairs: 20000
+  image_size: 224
+
+training:
+  batch_size: 32
+  epochs: 50
+  lr: 1.0e-4
+  num_workers: 4
+
+model:
+  pretrained: true
+  hidden_dim: 512
+  dropout_rate: 0.5
+  freeze_backbone: false
+
+output:
+  checkpoint_dir: "checkpoints"
+  output_dir: "outputs/semd_et_pm_noisy"

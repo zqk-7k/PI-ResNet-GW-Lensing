@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "GW Lensing Pair Classifier"
+message: "If you use this code, please cite the associated APJS paper and this software repository."
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Qikai
+repository-code: "https://github.com/zqk-7k/PI-ResNet-GW-Lensing"
+version: "0.1.0"
+date-released: "2026-05-06"
+license: MIT
